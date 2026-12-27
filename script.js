@@ -4,8 +4,7 @@ const clients = [
   { name: "BoursoBank", logo: "/images/clients/boursobank-removebg-preview.webp", url: "https://www.boursobank.com" },
   { name: "SNCF", logo: "/images/clients/sncf-removebg-preview.webp", url: "https://sncf.com" },
   { name: "Jamel Comedy Club", logo: "/images/clients/jamel-comedy-club-removebg-preview.webp", url: null },
-  { name: "Pathé", logo: "/images/clients/pathe-removebg-preview.webp", url: "https://pathe.com" },
-  { name: "Epitech", logo: "/images/clients/epitech.svg", url: "https://epitech.eu" }
+  { name: "Pathé", logo: "/images/clients/pathe-removebg-preview.webp", url: "https://pathe.com" }
 ];
 
 // Bandeau "Ils nous font confiance" (page d'accueil uniquement) : no-op sur
