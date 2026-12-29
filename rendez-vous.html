@@ -41,12 +41,16 @@ nav{position:relative;z-index:20;max-width:100%;margin:20px auto 0;display:grid;
 .rdv-context-title{font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:700;color:#FFF2B2;}
 
 .rdv-cta-section{background:#ffffff;border-radius:32px;margin-top:24px;padding:64px 48px;text-align:center;box-shadow:0 4px 40px rgba(0,0,0,0.06),0 1px 8px rgba(0,0,0,0.04);}
-.rdv-points{display:flex;justify-content:center;gap:0;flex-wrap:wrap;margin-bottom:48px;}
+.rdv-points{display:flex;justify-content:center;align-items:flex-end;gap:0;flex-wrap:wrap;margin-bottom:48px;}
 .rdv-point{padding:0 40px;position:relative;}
 .rdv-point+.rdv-point::before{content:'';position:absolute;left:0;top:4px;bottom:4px;width:1px;background:rgba(0,0,0,0.08);}
 .rdv-point-dot{width:6px;height:6px;border-radius:50%;background:#F7D000;margin:0 auto 10px;}
 .rdv-point-n{font-family:'Jost',sans-serif;font-size:22px;font-weight:900;color:#0D419A;}
 .rdv-point-l{font-family:'Jost',sans-serif;font-size:11px;font-weight:700;color:rgba(0,0,0,0.35);text-transform:uppercase;letter-spacing:2px;margin-top:4px;}
+.rdv-laurie{text-decoration:none;}
+.rdv-laurie .rdv-point-l{color:#0D419A;}
+.rdv-laurie:hover .rdv-point-l{text-decoration:underline;}
+.rdv-avatar{width:72px;height:72px;border-radius:50%;background:#FFF2B2;color:#0D419A;display:grid;place-items:center;margin:0 auto 12px;font-family:'Syne',sans-serif;font-size:22px;font-weight:800;}
 .rdv-cta-btn{display:inline-flex;align-items:center;gap:10px;background:#0D419A;color:#FFF2B2;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:2px;padding:18px 48px;border-radius:2px;text-decoration:none;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;}
 .rdv-cta-btn:hover{background:#0a2d7a;transform:translateY(-2px);box-shadow:0 8px 24px rgba(13,65,154,0.3);}
 .rdv-cta-note{margin-top:20px;font-size:12px;color:rgba(0,0,0,0.35);}
@@ -78,7 +82,9 @@ nav{position:relative;z-index:20;max-width:100%;margin:20px auto 0;display:grid;
   .rdv-hero{padding:56px 28px;}
   .rdv-pitch{white-space:normal;}
   .rdv-cta-section{padding:40px 24px;}
+  .rdv-points{row-gap:28px;}
   .rdv-point{padding:0 20px;}
+  .rdv-point+.rdv-point::before{display:none;}
 }
 </style>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -92,7 +98,7 @@ nav{position:relative;z-index:20;max-width:100%;margin:20px auto 0;display:grid;
   <div class="nr">
     <a href="formations">Formations</a>
     <a href="impro-club">Impro Club</a>
-    <a href="a-propos/">Nous connaître</a>
+    <a href="a-propos/">Qui sommes-nous</a>
   </div>
   <a href="rendez-vous" class="ncta active" aria-current="page">Contact</a>
 </nav>
@@ -109,7 +115,7 @@ nav{position:relative;z-index:20;max-width:100%;margin:20px auto 0;display:grid;
   <div class="rdv-cta-section">
     <div class="rdv-points">
       <div class="rdv-point"><div class="rdv-point-dot"></div><div class="rdv-point-n">20m</div><div class="rdv-point-l">Appel découverte</div></div>
-      <div class="rdv-point"><div class="rdv-point-dot"></div><div class="rdv-point-n">Gratuit</div><div class="rdv-point-l">Sans engagement</div></div>
+      <a class="rdv-point rdv-laurie" href="https://www.linkedin.com/in/laurie-b%C3%A9natte-wexecutive/" target="_blank" rel="noopener noreferrer"><div class="rdv-avatar" aria-hidden="true">LB</div><div class="rdv-point-n">Échange</div><div class="rdv-point-l">avec Laurie Bénatte · LinkedIn</div></a>
       <div class="rdv-point"><div class="rdv-point-dot"></div><div class="rdv-point-n">Sous 24h</div><div class="rdv-point-l">Réponse garantie</div></div>
     </div>
     <a href="https://calendly.com/laurie-benatte-getupprod/30min" target="_blank" rel="noopener" id="rdvCtaBtn" class="rdv-cta-btn">Réserver mon appel →</a>

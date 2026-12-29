@@ -145,7 +145,7 @@ body{font-family:'Jost',sans-serif;background:var(--bg);color:var(--dark);}
   <div class="nr">
     <a href="formations" class="active" aria-current="page">Formations</a>
     <a href="impro-club">Impro Club</a>
-    <a href="a-propos/">Nous connaître</a>
+    <a href="a-propos/">Qui sommes-nous</a>
   </div>
   <a href="rendez-vous" class="ncta">Contact</a>
 </nav>
@@ -158,7 +158,7 @@ body{font-family:'Jost',sans-serif;background:var(--bg);color:var(--dark);}
 <div class="intro-wrap">
   <div class="intro">
     <div>
-      <div class="intro-label">Catalogue 2026</div>
+      <div class="intro-label">Catalogue 2027</div>
       <div class="intro-title">Nos<br>formations</div>
     </div>
     <div class="intro-right">
@@ -205,7 +205,7 @@ FORMATIONS.forEach(function(f){
   var div=document.createElement('div');
   div.className='formation';
   div.dataset.formationId=f.id;
-  div.innerHTML='<div class="f-row"><div class="f-num">'+f.num+'</div><div class="f-main"><div class="f-tag">'+f.tag+'</div><div class="f-title">'+f.title+'</div><div class="f-desc">'+f.desc+'</div></div><div class="f-right"><div><div class="f-accent"></div><div class="f-format">'+f.format+'</div></div><div class="f-cta">Découvrir →</div></div></div>';
+  div.innerHTML='<div class="f-row"><div class="f-num">'+f.num+'</div><div class="f-main"><div class="f-tag">'+f.tag+'</div><div class="f-title">'+f.title+'</div><div class="f-desc">'+f.desc+'</div></div><div class="f-right"><div><div class="f-accent"></div>'+(f.format?'<div class="f-format">'+f.format+'</div>':'')+'</div><div class="f-cta">Découvrir →</div></div></div>';
   div.onclick=function(){openPanel(f.id);};
   cat.appendChild(div);
 });
@@ -262,7 +262,7 @@ function openPanel(id){
     '<div class="panel-accent"></div>'+
     '<div class="panel-title">'+f.title+'</div>'+
     '<div class="panel-desc">'+f.desc+'</div>'+
-    '<div class="panel-format"><div class="fmt-pill">'+f.format+'</div></div>'+
+    (f.format?'<div class="panel-format"><div class="fmt-pill">'+f.format+'</div></div>':'')+
     '<div class="panel-section"><div class="panel-section-label">Pour qui</div>'+whoHtml+'</div>'+
     '<div class="panel-section"><div class="panel-section-label">Objectif</div><div class="panel-section-text">'+f.objective+'</div></div>'+
     apprentissageHtml+
